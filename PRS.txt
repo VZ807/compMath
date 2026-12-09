@@ -1,0 +1,21 @@
+Invisable rabbit:
+1. Geometery and Game theory
+2. Euclidian plane, Pythagorean theorem, Pigoenhole, Induction
+3. Some thinges are available, somethings, I will have to work on.
+4. Planes,Orth Dist lemma, Game State, Stragies, growth bound.
+
+Lamps: 
+1. Enumerative combinatorics
+2. Bijective proofs, Parity, Cardinality, Genrating Functions, 
+3. Finite sets, parity, Bijections
+4. none
+
+Judges: 
+1. Combinatorics 
+2. Double Counting, Convexity, Pigoenhole
+3. everything big that I need is in there
+4. Double counting, lower bounds, counting agreements, rating matrix 
+
+I will pick the Lamp problem
+
+

@@ -62,7 +62,7 @@ infixr 4 _⊎_
 -- excluded-middle A = {! !}
 --
 -- double-negation-elim : (A : Set) → ¬ (¬ A) → A
--- double-negation-elim A not-not-a = {! !}
+-- double-negation-elim A not-not-a = {!  !}
 --
 -- Why can double-negation-intro be completed, but neither experiment has a
 -- general constructive implementation? What evidence is missing in each?
@@ -85,6 +85,8 @@ triple-negation-elim not-not-not-a a = not-not-not-a (λ z → z a)
 -- Use that function as evidence for the right branch, then apply reject.
 double-negated-lem : (A : Set) → ¬ (¬ (A ⊎ (¬ A)))
 double-negated-lem A reject = reject (right (λ z → reject (left z)))
+
+-- double-negated-lem A reject = reject (right (λ z → reject (left z)))
 
 ----------------------------------------
 -- Currying and the Curry-Howard correspondence
